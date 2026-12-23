@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.BlttTst2" parent="Theme.Material3.Dark.NoActionBar">
+        <!-- الألوان الأساسية للهوية العصرية -->
+        <item name="colorPrimary">#4F7CFF</item>
+        <item name="colorPrimaryContainer">#1E2A4A</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorOnPrimaryContainer">#DCE4FF</item>
+
+        <item name="colorSecondary">#00D2A0</item>
+        <item name="colorSecondaryContainer">#0E3B34</item>
+        <item name="colorOnSecondary">#00201A</item>
+        <item name="colorOnSecondaryContainer">#B8F5E6</item>
+
+        <item name="colorSurface">#111622</item>
+        <item name="colorOnSurface">#E8ECF4</item>
+        <item name="colorSurfaceVariant">#1B2233</item>
+        <item name="colorOnSurfaceVariant">#A7B0C4</item>
+        <item name="colorOutline">#2D374D</item>
+
+        <!-- الخلفية الرئيسية وشريط الحالة -->
+        <item name="android:windowBackground">#0B0F18</item>
+        <item name="android:statusBarColor">#0B0F18</item>
+        <item name="android:navigationBarColor">#0B0F18</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">false</item>
+    </style>
+
+</resources>
