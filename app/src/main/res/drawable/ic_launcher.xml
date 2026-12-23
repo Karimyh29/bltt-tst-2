@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- الخلفية الدائرية الداكنة -->
+    <path
+        android:fillColor="#0B0F18"
+        android:pathData="M54,54m-54,0a54,54 0,1 1,108 0a54,54 0,1 1,-108 0" />
+
+    <!-- دائرة داخلية بلون الهوية -->
+    <path
+        android:fillColor="#1E2A4A"
+        android:pathData="M54,54m-44,0a44,44 0,1 1,88 0a44,44 0,1 1,-88 0" />
+
+    <!-- رمز البلوتوث (مكبّر ومتمركز) -->
+    <group
+        android:scaleX="2.6"
+        android:scaleY="2.6"
+        android:translateX="22.8"
+        android:translateY="22.8">
+        <path
+            android:fillColor="#4F7CFF"
+            android:pathData="M17.71,7.71L12,2h-1v7.59L6.41,5L5,6.41L10.59,12L5,17.59L6.41,19L11,14.41V22h1l5.71,-5.71L13.41,12L17.71,7.71zM13,5.83l1.88,1.88L13,9.59V5.83zM14.88,16.29L13,18.17v-3.76L14.88,16.29z" />
+    </group>
+
+    <!-- سهم للأعلى (يسار) -->
+    <group
+        android:scaleX="2.2"
+        android:scaleY="2.2"
+        android:translateX="4"
+        android:translateY="27">
+        <path
+            android:fillColor="#00D2A0"
+            android:pathData="M2,10L5,5L8,10z" />
+    </group>
+
+    <!-- سهم للأسفل (يمين) -->
+    <group
+        android:scaleX="2.2"
+        android:scaleY="2.2"
+        android:translateX="74"
+        android:translateY="27">
+        <path
+            android:fillColor="#00D2A0"
+            android:pathData="M2,4L5,9L8,4z" />
+    </group>
+
+</vector>
