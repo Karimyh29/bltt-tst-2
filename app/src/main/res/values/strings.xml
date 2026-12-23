@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">bltt tst 2</string>
+
+    <!-- خدمة إمكانية الوصول -->
+    <string name="accessibility_service_label">تحكم بإيماءات السماعة</string>
+    <string name="accessibility_service_description">خدمة التقاط أزرار سماعة Anker R50i NC: ضغطة واحدة للسحب لأعلى الشاشة، وضغطتان للسحب لأسفل الشاشة.</string>
+
+    <!-- واجهة التطبيق -->
+    <string name="app_title">bltt tst 2</string>
+    <string name="app_subtitle">تحكم بشاشة هاتفك عبر أزرار سماعة البلوتوث</string>
+    <string name="status_enabled">الخدمة مفعّلة وتعمل الآن</string>
+    <string name="status_disabled">الخدمة غير مفعّلة حالياً</string>
+    <string name="btn_open_settings">فتح إعدادات إمكانية الوصول</string>
+
+    <string name="card_gestures_title">الإيماءات المبرمجة</string>
+    <string name="gesture_one_title">ضغطة واحدة</string>
+    <string name="gesture_one_desc">سحب الشاشة إلى الأعلى</string>
+    <string name="gesture_two_title">ضغطتان متتاليتان</string>
+    <string name="gesture_two_desc">سحب الشاشة إلى الأسفل</string>
+
+    <string name="card_headset_title">السماعة المدعومة</string>
+    <string name="card_headset_desc">Anker Soundcore R50i NC (تجميع الضغطات: 500ms)</string>
+
+    <string name="card_note_title">طريقة التشغيل</string>
+    <string name="card_note_desc">1. اضغط على زر التفعيل بالأسفل وامنح إذن خدمة إمكانية الوصول.\n2. تأكد من اتصال السماعة بالهاتف عبر البلوتوث.\n3. استخدم زر السماعة: ضغطة واحدة للأعلى، وضغطتان للأسفل.</string>
+
+    <string name="btn_test_up">تجربة السحب للأعلى</string>
+    <string name="btn_test_down">تجربة السحب للأسفل</string>
+    <string name="toast_not_enabled">يرجى تفعيل خدمة إمكانية الوصول أولاً</string>
+    <string name="toast_gesture_triggered">تم تنفيذ الإيماءة</string>
+</resources>
